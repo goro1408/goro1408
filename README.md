@@ -14,7 +14,7 @@ With a strong foundation in IT operations and a dedication to cybersecurity, Iâ€
 - **Cyber Hero Certificate**
 - **Cisco Introduction to Cyber Security**
 - **Cisco Ethical Hacker**
-- **TryHackMe Security Analyst Level 1 (SAL1)**
+- **TryHackMe SOC Level 1 Learning Path**
   
 My education at Holberton School and pursuit of these certifications are preparing me to handle advanced cyber threats, secure systems, and protect critical data.
 
@@ -24,7 +24,7 @@ My education at Holberton School and pursuit of these certifications are prepari
 - **Programming Languages:** C, Python, SQL, Bash
 - **Security Tools:** VirtualBox, Azure, SIEM systems, Hyper-V
 - **Platforms & Technologies:** Microsoft Office Suite, Google Workspace, Virtualized Environments (Azure, VirtualBox)
-- **Core Competencies:** Threat Analysis, IT Support, Incident Response, Vulnerability Scanning, Technical Troubleshooting
+- **Core Competencies:** Threat Analysis, IT Support, Technical Troubleshooting
 
 ---
 
@@ -38,10 +38,7 @@ My education at Holberton School and pursuit of these certifications are prepari
   *Developing software with strict security standards.* These projects emphasize memory management, error handling, and adherence to coding best practices, foundational skills for secure software development.
 
 - **[CyberSecurity Portfolio](https://github.com/goro1408/CyberSecurity-Portfolio)**  
-  Showcasing various projects that demonstrate skills and knowledge in cybersecurity, including network scanning, password cracking, and port scanning. Here are some tools used:
-  - **Nmap** for network scanning
-  - **Hashcat** for password cracking
-  - **Wireshark** for packet analysis
+  Python security tools built with Scapy and Npcap: a network and port scanner, a brute force login tester, a password strength checker, and a packet filtering firewall simulator.
 
 - **[IT Troubleshooting Toolkit](https://github.com/goro1408/IT-Troubleshooting-Toolkit)**  
   *A toolkit created for rapid diagnosis and resolution of common IT support issues.* It includes automation scripts and knowledge articles to streamline troubleshooting processes.

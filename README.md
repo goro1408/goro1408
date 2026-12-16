@@ -1,78 +1,35 @@
-# 👋 Orlando Del Valle Sanchez  
-**Aspiring Cybersecurity Professional**
+# Orlando Del Valle Sanchez
+
+**Cybersecurity product support · Endpoint security · Identity and access**  
+Orlando, Florida · English & Spanish · [LinkedIn](https://www.linkedin.com/in/ods1408/) · [Email](mailto:orlando_sanchez1224@hotmail.com)
+
+I help people figure out why an application stopped working, an endpoint agent went offline or a sign-in keeps looping. My favorite part of support is turning a tricky case into a checklist the next person can use.
+
+At **ThreatLocker**, I supported 25–30 MSP and MSSP partners a day across Windows, macOS and Linux. I resolved **90% of cases the same day** and earned **1,000+ positive chat ratings**.
+
+## How I troubleshoot
+
+- **Endpoint agents.** I built a checklist for diagnosing corrupted agents using Windows registry keys, SQLite queries and file timestamps. It cut repair time from 45–60 minutes to **under 15 minutes**.
+- **Single sign-on.** During a live session, I traced a recurring login loop to a SAML configuration mismatch. The customer’s administrator corrected it in under 30 minutes.
+
+## Selected projects
+
+### [SSH log analyzer](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/projects/log-analyzer/log_analyzer.py) · Python
+
+Did any suspicious login attempts succeed? I wrote a tool to group SSH failures by IP address and username. In the sample log, one address accounted for seven of ten failures. None of the successful logins came from that address.
+
+[Read the incident report](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/projects/log-analyzer/INCIDENT-REPORT.md) · [Review the tests](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/tests/test_tools.py)
+
+### [Phishing investigation](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/reports/phishing-email-analysis.md) · Email security
+
+I created a simulated Microsoft 365 email and documented how I’d investigate a user report, from checking sender authentication to identifying suspicious links and recommending next steps.
+
+### [Firewall simulator](https://github.com/goro1408/firewall_project/blob/main/src/firewall.py) · Python and Scapy
+
+I built a simulator that inspects packets, checks IP addresses, ports and protocols against rules, and logs matches with timestamps. It shows which traffic a rule would flag without changing network traffic.
+
+[Explore my cybersecurity portfolio →](https://github.com/goro1408/CyberSecurity-Portfolio)
 
 ---
 
-🔐 **Cybersecurity Focus**  
-With a strong foundation in IT operations and a dedication to cybersecurity, I’m on a journey to become a top-tier penetration tester. I’m currently honing my skills in areas like threat detection, vulnerability management, and ethical hacking, working with real-world tools and frameworks to build a resilient skill set in cybersecurity.
-
-### 🚀 Certifications & Training
-- **CompTIA Security+ (In Progress)**
-- **Google Cybersecurity Certificate**
-- **Google IT Support Professional Certificate**
-- **Google AI Professional Certificate**
-- **Cyber Hero Certificate**
-- **Cisco Introduction to Cyber Security**
-- **Cisco Ethical Hacker**
-- **TryHackMe SOC Level 1 Learning Path**
-  
-My education at Holberton School and pursuit of these certifications are preparing me to handle advanced cyber threats, secure systems, and protect critical data.
-
----
-
-💻 **Tech Stack & Skills**  
-- **Programming Languages:** C, Python, SQL, Bash
-- **Security Tools:** VirtualBox, Azure, SIEM systems, Hyper-V
-- **Platforms & Technologies:** Microsoft Office Suite, Google Workspace, Virtualized Environments (Azure, VirtualBox)
-- **Core Competencies:** Threat Analysis, IT Support, Technical Troubleshooting
-
----
-
-📂 **Key Projects**  
-- **[SOC and Honeynet Deployment on Azure](https://github.com/goro1408/SOC-Honeynet-Azure)**  
-  *Building a Security Operations Center in Azure for threat monitoring and incident response.* This project includes setting up a honeynet for studying attack patterns and designing defense strategies.
-
-  ![SOC and Honeynet Deployment Diagram](https://github.com/goro1408/SOC-Honeynet-Azure/blob/main/image_2024-11-13_230824208.png)
-
-- **[Low-Level Programming in C](https://github.com/goro1408/holbertonschool-low_level_programming)**  
-  *Developing software with strict security standards.* These projects emphasize memory management, error handling, and adherence to coding best practices, foundational skills for secure software development.
-
-- **[CyberSecurity Portfolio](https://github.com/goro1408/CyberSecurity-Portfolio)**  
-  Python security tools built with Scapy and Npcap: a network and port scanner, a brute force login tester, a password strength checker, and a packet filtering firewall simulator.
-
-- **[IT Troubleshooting Toolkit](https://github.com/goro1408/IT-Troubleshooting-Toolkit)**  
-  *A toolkit created for rapid diagnosis and resolution of common IT support issues.* It includes automation scripts and knowledge articles to streamline troubleshooting processes.
-
-### 📄 [Complete Portfolio](https://docs.google.com/document/d/e/2PACX-1vRgKNbbW07drPwEExqTniwvIDrC-cgnR3WEfVunvouKTdCCcVpaDNPdUU2pDj4XN5-KHPqGsan7HN6o/pub)
-Explore my full portfolio in Google Drive for additional documentation, detailed project insights, and other cybersecurity materials.
-
----
-
-### Additional Projects
-- [Script Collection](https://github.com/goro1408/script-collection): A repository of helpful automation scripts.
-- [Network Security Tools](https://github.com/goro1408/network-security-tools): Custom tools for network security testing.
-
----
-
-🎯 **Career Goals**  
-- **Achieve OSCP Certification:** Pursuing the OSCP (Offensive Security Certified Professional) certification to elevate my penetration testing expertise and gain hands-on experience in advanced security techniques.
-- **Expand Threat Intelligence Skills:** Working toward a deep understanding of cyber threats to develop proactive defenses against the latest attack methods.
-- **Master Ethical Hacking:** Continually enhancing my ethical hacking capabilities to protect organizations and contribute to a safer digital world.
-
----
-
-🌐 **Beyond Cybersecurity**  
-When I’m not working on security, you’ll find me gaming, exploring the latest tech, or learning from top cybersecurity podcasts like *CyberWire Daily* and *Darknet Diaries.* I also enjoy delving into sci-fi and staying inspired by the possibilities of future technologies.
-
----
-
-🔗 **Connect with Me**  
-- **LinkedIn:** [Orlando Del Valle Sanchez](https://www.linkedin.com/in/ods1408/)
-- **GitHub:** [goro1408](https://github.com/goro1408)
-- **Email:** [orlando_sanchez1224@hotmail.com](mailto:orlando_sanchez1224@hotmail.com)
-
----
-
-⭐ **I’m always open to collaboration on cybersecurity projects, IT support initiatives, and learning opportunities. Feel free to reach out!**
-
----
+I’m working toward **CompTIA Security+** and looking for cybersecurity product support and technical support engineering roles, remote in the US or based in Orlando.

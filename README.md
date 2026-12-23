@@ -1,11 +1,11 @@
 # Orlando Del Valle Sanchez
 
 **Cybersecurity product support · Endpoint security · Identity and access**  
-Orlando, Florida · English & Spanish · [LinkedIn](https://www.linkedin.com/in/ods1408/) · [Email](mailto:orlando_sanchez1224@hotmail.com)
+Orlando, Florida · English & Spanish · [LinkedIn](https://www.linkedin.com/in/ods1408/)
 
 I help people figure out why an application stopped working, an endpoint agent went offline or a sign-in keeps looping. My favorite part of support is turning a tricky case into a checklist the next person can use.
 
-At **ThreatLocker**, I supported 25–30 MSP and MSSP partners a day across Windows, macOS and Linux. I resolved **90% of cases the same day** and earned **1,000+ positive chat ratings**.
+At **ThreatLocker**, I supported managed service providers across Windows, macOS and Linux. I resolved **90% of cases the same day** and earned **1,000+ positive chat ratings**.
 
 ## How I troubleshoot
 
@@ -16,7 +16,7 @@ At **ThreatLocker**, I supported 25–30 MSP and MSSP partners a day across Wind
 
 ### [SSH log analyzer](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/projects/log-analyzer/log_analyzer.py) · Python
 
-Did any suspicious login attempts succeed? I wrote a tool to group SSH failures by IP address and username. In the sample log, one address accounted for seven of ten failures. None of the successful logins came from that address.
+Did any suspicious login attempts succeed? I wrote a tool to group SSH failures by IP address and username. The log is made up for practice. In it, one address accounted for seven of ten failures. None of the successful logins came from that address.
 
 [Read the incident report](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/projects/log-analyzer/INCIDENT-REPORT.md) · [Review the tests](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/tests/test_tools.py)
 
@@ -26,9 +26,16 @@ I created a simulated Microsoft 365 email and documented how I’d investigate a
 
 ### [Firewall simulator](https://github.com/goro1408/firewall_project/blob/main/src/firewall.py) · Python and Scapy
 
-I built a simulator that inspects packets, checks IP addresses, ports and protocols against rules, and logs matches with timestamps. It shows which traffic a rule would flag without changing network traffic.
+I built a simulator that inspects packets, checks IP addresses, ports and protocols against rules, and logs matches with timestamps. It shows which traffic a rule would flag without changing network traffic. A demo mode runs in seconds with no setup.
 
 [Explore my cybersecurity portfolio →](https://github.com/goro1408/CyberSecurity-Portfolio)
+
+## Training
+
+- **Holberton School**, June 2024 to February 2025. Full Stack Software Engineer certificate, March 2025.
+- **ThreatLocker** Cyber Hero Certification.
+- **Google** Cybersecurity and IT Support Professional Certificates.
+- **TryHackMe** SOC Level 1 learning path.
 
 ---
 

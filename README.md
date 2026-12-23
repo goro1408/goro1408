@@ -1,7 +1,7 @@
 # Orlando Del Valle Sanchez
 
 **Cybersecurity product support · Endpoint security · Identity and access**  
-Orlando, Florida · English & Spanish · [LinkedIn](https://www.linkedin.com/in/ods1408/)
+Orlando, Florida · English & Spanish · [Website](https://goro1408.github.io/) · [LinkedIn](https://www.linkedin.com/in/ods1408/)
 
 I help people figure out why an application stopped working, an endpoint agent went offline or a sign-in keeps looping. My favorite part of support is turning a tricky case into a checklist the next person can use.
 
@@ -16,7 +16,7 @@ At **ThreatLocker**, I supported managed service providers across Windows, macOS
 
 ### [SSH log analyzer](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/projects/log-analyzer/log_analyzer.py) · Python
 
-Did any suspicious login attempts succeed? I wrote a tool to group SSH failures by IP address and username. The log is made up for practice. In it, one address accounted for seven of ten failures. None of the successful logins came from that address.
+Did any suspicious login attempts succeed? I made this tool with help from Claude, an AI assistant. It groups SSH failures by IP address and username. The log is made up for practice. In it, one address accounted for seven of ten failures. None of the successful logins came from that address.
 
 [Read the incident report](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/projects/log-analyzer/INCIDENT-REPORT.md) · [Review the tests](https://github.com/goro1408/CyberSecurity-Portfolio/blob/main/tests/test_tools.py)
 
